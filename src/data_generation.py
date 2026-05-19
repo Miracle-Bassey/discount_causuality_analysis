@@ -45,6 +45,7 @@ def generate_data(n_days=365, seed=42):
         + np.random.normal(0, 100, n_days)
     ).astype(int)
 
+
     # Pricing
     df["base_price"] = 100
 
